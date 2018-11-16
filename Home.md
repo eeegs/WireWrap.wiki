@@ -15,9 +15,9 @@ Supported binding types are:
 * **text**: Sets (or creates) the first textNode child of the current DOM element to the value described in the data object path.
 * **class**: adds or removes a class entry of the same name as the last part of the data object path.
 * **id**: set a 'data-id' value.
-* **style**: the the value of a style item of the same name as the last part of the data object path.
+* **style**: sets the value of a style item of the same name as the last part of the data object path.
 * **value**: binds to the value of the DOM item.
-* **option**: used on a DOM container item (any nodeType) to binfd the vaules of the underlying set of radio buttons.
+* **option**: used on a DOM container item (any nodeType) to binf the values of the underlying set of radio buttons.
 
 Assuming the following data:
 
@@ -49,8 +49,7 @@ Then the following examples will work:
 
 To complete the binding (assuming these DOM elements were in a Div):
 
-Wrap.Wire(divElement, data);
+`Wrap.Wire(divElement, data);`
 
-
-The Data object will always be upto datewith any edits; so can be sent back to the server whenever necessary.
+The Data object will always be up to date with any edits; so can be sent back to the server whenever necessary.
 
